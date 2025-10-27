@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+ <!-- Intro Screen -->
+<div class="intro-screen">
+  <div class="intro-content">
+    <div class="tenor-gif-embed" data-postid="22536058" data-share-method="host" data-aspect-ratio="1" data-width="300px">
+      <a href="https://tenor.com/view/bear-kiss-bear-kisses-kiss-kisses-love-gif-22536058">Bear Kiss Bear Kisses Sticker</a>
+      from <a href="https://tenor.com/search/bear+kiss-stickers">Bear Kiss Stickers</a>
+    </div>
+    <p class="intro-text">💞 Happy Anniversary 💞</p>
+  </div>
+</div>
+
+<!-- Load Tenor Script -->
+<script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+  <!-- Falling hearts animation -->
+  <div class="hearts-container"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <h2>💞 Our Anniversary</h2>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#letter">Letter</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <header>
+      <h1>Happy Anniversary, BABI</h1>
+      <p>Every moment with you is a memory I’ll cherish forever.</p>
+    </header>
+
+    <div class="message">
+      <h2>💌 Quote From the Heart</h2>
+      <p>
+        From the moment we met, you’ve filled my days with laughter, comfort, and love.  
+        Every little thing about you makes my world brighter.  
+        Here’s to many more years of adventures, smiles, and unforgettable memories.  
+        I love you endlessly. 💖
+      </p>
+    </div>
+  </section>
+
+  <!-- Photos Section -->
+  <section id="photos">
+    <h2>📸 Our Beautiful Moments</h2>
+    <p>Every picture tells our love story.</p>
+    <div class="gallery">
+      <img src="img1.jpg" alt="Couple holding hands">
+      <img src="img2.jpg" alt="Romantic sunset">
+      <img src="img3.jpg" alt="Smiling couple">
+    </div>
+  </section>
+
+  <!-- Videos Section -->
+  <section id="videos">
+    <h2>🎥 Our Favorite Moments Together</h2>
+    <p>Press play and relive the love. 💕</p>
+    <div class="videos">
+      <iframe src="vid1.mp4" title="Love Video 1" allowfullscreen></iframe>
+      <iframe src="vid2.mp4" title="Love Video 2" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Love Letter Section -->
+  <section id="letter">
+    <h2>💖 My Letter To You</h2>
+    <div class="love-letter">
+      <p>
+        Happy anniv babi,<br><br>
+        Hi baks. Happi 1st anniv hhihih anniv na natin, sana magustuhan mo ginawa ko self made website. to start my message for you i would like to say that 
+        thank you for giving me this chance to show my love with you. alam ko na may ups and downs tayo palagi, but remember na i have you and you have me palagi. alam ko hindi ako 
+        masyado poetic na guy or what pero i know deep inside my heart that actions are more louder then words.<br><br>
+        
+        Naalala ko nung una call natin na kinikilig ka pa ngayon hindi ka na kinikilig. sakit na siguro ako sa ulo mo noh kaya d ka ni kinikilig, joke aside ayun 
+        im glad na ikaw yung kasama ko lumalaban ngayon sa rs natin at ikaw ang pahinga ko sa nakakapagod na mundo. ayun lang I LOVE YOUUU, ALWAYS REMEMBER THAT 
+        I'M ALWAYS PROUD OF YOU. dito lang me lagi sa tabi mo hindi kita iiwanan mwaaaa cheers to our 1st year Anniversary<br><br>
+        Forever yours,<br>
+        <span class="signature">— Gab pogi 💌</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>I LOVE YOU 5 EVER 💞</p>
+  </footer>
+
+  <!-- Heart animation script -->
+  <script>
+    const heartsContainer = document.querySelector('.hearts-container');
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '💖';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+      heartsContainer.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 300);
+
+    // Hide intro after a few seconds
+    window.addEventListener('load', () => {
+      const intro = document.querySelector('.intro-screen');
+      setTimeout(() => {
+        intro.classList.add('fade-out');
+        setTimeout(() => intro.style.display = 'none', 1000);
+      }, 4000);
+    });
+  </script>
+
+</body>
+</html>
